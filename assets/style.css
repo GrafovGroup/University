@@ -11,7 +11,7 @@ body{min-height:100svh}
 .crest{width:clamp(78px,12vw,118px);height:auto;overflow:visible;filter:drop-shadow(0 5px 20px #08152d80);animation:reveal 1.5s ease-out both}
 .crest path{fill:#142b6020;stroke:var(--gold);stroke-width:1.75;stroke-dasharray:390;animation:draw 2.3s cubic-bezier(.23,1,.32,1) both}
 .crest text{font-family:Georgia,'Times New Roman',serif;font-size:79px;fill:var(--gold);animation:reveal 1.7s .4s both}
-h1{white-space:nowrap;font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.055em;font-size:clamp(54px,10vw,126px);line-height:.9;margin:23px 0 0;text-shadow:0 3px 26px #08152d88;animation:reveal 1.8s .8s both}
+h1{white-space:nowrap;font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.005em;font-size:clamp(54px,10vw,126px);line-height:.9;margin:23px 0 0;text-shadow:0 3px 26px #08152d88;animation:reveal 1.8s .8s both}
 .rule{height:1px;background:var(--gold);width:48px;margin:28px 0 20px;animation:reveal 1.5s 1.3s both}
 .tagline{margin:0;color:var(--gold);font-size:clamp(12px,1.4vw,17px);letter-spacing:.22em;font-weight:600;text-transform:uppercase;text-shadow:0 2px 16px #08152d;animation:reveal 1.8s 1.5s both}
 .footer{display:flex;align-items:center;justify-content:flex-end;z-index:2;min-height:44px}
