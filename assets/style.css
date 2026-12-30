@@ -14,14 +14,11 @@ body{min-height:100svh}
 h1{white-space:nowrap;font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.055em;font-size:clamp(54px,10vw,126px);line-height:.9;margin:23px 0 0;text-shadow:0 3px 26px #08152d88;animation:reveal 1.8s .8s both}
 .rule{height:1px;background:var(--gold);width:48px;margin:28px 0 20px;animation:reveal 1.5s 1.3s both}
 .tagline{margin:0;color:var(--gold);font-size:clamp(12px,1.4vw,17px);letter-spacing:.22em;font-weight:600;text-transform:uppercase;text-shadow:0 2px 16px #08152d;animation:reveal 1.8s 1.5s both}
-.footer{display:flex;align-items:center;justify-content:space-between;gap:12px;z-index:2;min-height:44px}
+.footer{display:flex;align-items:center;justify-content:flex-end;z-index:2;min-height:44px}
 .contact{display:block;margin-left:auto;text-align:right;color:#fff;text-decoration:none;font-size:clamp(15px,1.2vw,19px);line-height:1.5;padding:10px 0;text-shadow:0 1px 8px var(--midnight)}
 .contact span{color:var(--gold);margin-right:.3em;font-weight:600}
 .contact:hover,.contact:focus-visible{text-decoration:underline;text-underline-offset:4px}
-.motion{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:42px;border:1px solid #ffffff55;border-radius:50px;padding:0 14px;color:#fff;background:#08152d35;cursor:pointer;font-size:12px;letter-spacing:.04em}
-.motion:hover{border-color:var(--gold);background:#08152d80}
-.motion svg{width:14px;height:14px;fill:currentColor}
-a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:5px}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:5px}
 .cap{position:absolute;width:clamp(32px,6vw,105px);opacity:0;filter:drop-shadow(0 2px 6px #08152d66);animation:float 14s infinite linear;animation-delay:var(--delay);left:var(--left);bottom:-12%;transform:rotate(var(--rotation))}
 .cap:nth-child(2n){animation-duration:18s}
 .cap:nth-child(3n){width:clamp(24px,4vw,72px)}
@@ -34,9 +31,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 @keyframes draw{from{stroke-dashoffset:390}to{stroke-dashoffset:0}}
 @keyframes reveal{from{opacity:0;transform:translateY(11px)}to{opacity:1;transform:translateY(0)}}
 @keyframes float{0%{opacity:0;transform:translate(0,0) rotate(var(--rotation))}12%{opacity:.63}68%{opacity:.6}100%{opacity:0;transform:translate(var(--drift),-113svh) rotate(calc(var(--rotation) + 150deg))}}
-@media(max-width:600px){.stage{padding:20px}.scene{background-position:50% center}.brand{padding:28px 0 10px}h1{font-size:min(15vw,80px);margin-top:18px}.rule{margin:23px 0 18px}.tagline{font-size:11px;letter-spacing:.16em}.motion{width:44px;height:44px;padding:0;flex:none}.motion-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.shade{background:linear-gradient(180deg,#08152d67,#142b606e 46%,#08152d33 70%,#08152dcf),radial-gradient(ellipse at center,#08152d55,transparent 80%)}}
+@media(max-width:600px){.stage{padding:20px}.scene{background-position:50% center}.brand{padding:28px 0 10px}h1{font-size:min(15vw,80px);margin-top:18px}.rule{margin:23px 0 18px}.tagline{font-size:11px;letter-spacing:.16em}.shade{background:linear-gradient(180deg,#08152d67,#142b606e 46%,#08152d33 70%,#08152dcf),radial-gradient(ellipse at center,#08152d55,transparent 80%)}}
 @media(max-height:550px) and (orientation:landscape){.stage{padding:12px 28px}.brand{padding:6px 0 12px}.crest{width:65px}h1{font-size:clamp(44px,9vh,80px);margin-top:10px}.rule{margin:12px 0 10px}.tagline{font-size:11px}}
-@media(prefers-reduced-motion:reduce){.stage:not(.motion-enabled) *{animation:none!important}.stage:not(.motion-enabled) .cap{display:none}}
+@media(prefers-reduced-motion:reduce){.stage *{animation:none!important}.stage .cap{display:none}}
 @supports(height:100dvh){body,.stage{min-height:100dvh}}
-@media(max-width:380px){.footer{gap:7px}.contact{font-size:14px}.stage{padding:16px}.tagline{font-size:10px}}
+@media(max-width:380px){.contact{font-size:14px}.stage{padding:16px}.tagline{font-size:10px}}
 @media(max-width:430px){:lang(fr) .contact span{display:block;margin:0}}
